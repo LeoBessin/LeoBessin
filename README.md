@@ -1,8 +1,7 @@
 <img src="banner.png" alt="Leo Bessin. I build the tools developers work inside, and send the pieces upstream." width="100%">
 
 I write developer tools and send the pieces upstream. Plugins and connectors
-for the agent runner I work in, mods for Claude Code, and the Linux desktop I
-spend all day in.
+for the runners I work in, and the Linux desktop I spend all day in.
 
 Everything here is MIT. Versions are tagged and carry a changelog. Typecheck,
 tests and the build run in CI before anything lands, including the work agents
