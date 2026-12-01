@@ -7,14 +7,6 @@ Everything here is MIT. Versions are tagged and carry a changelog. Typecheck,
 tests and the build run in CI before anything lands, including the work agents
 wrote.
 
-### Upstream
-
-Patches sent to projects I do not own, rather than kept in a fork.
-
-**[stablyai/orca](https://github.com/stablyai/orca)** · CodeInput, an editable code field for plugin panels. A Discord connector and a Zoho Cliq connector, machine half and contract each. A fix for scrolling a Table's header sideways with its cells.
-
-**[EAnathos/Fangleaf](https://github.com/EAnathos/Fangleaf)** · release automation, promotion guards and the deploy path.
-
 ### How I work
 
 **Tools you can hold**  
