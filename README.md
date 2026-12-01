@@ -12,7 +12,7 @@ wrote.
 **Tools you can hold**  
 Software for the people who build software, running on their own machine, inspectable all the way down.
 
-<sub>`orca-mongo-studio`, `quiet-velvet`, `claude-roadmap-mod`, the Niri/Hyprland dotfiles.</sub>
+<sub>`orca-mongo-studio`, `quiet-velvet`, `claude-roadmap-mod`, `aqua`, the Quickshell environment I work in every day.</sub>
 
 **Agents for scale, gates for trust**  
 I ship at a volume agents make possible, then make the machine prove it: typecheck, tests, integration runs, CI.
